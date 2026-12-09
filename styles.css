@@ -1,0 +1,32 @@
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.search_container{
+    margin: 20px 0;
+    display:flex;
+    gap: 10px;
+}
+
+#resultsGrid{
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.movie_card{
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.hidden{
+    display: none;
+}
+
+.lodaing{
+    text-align:center;
+    padding: 20px;
+}
